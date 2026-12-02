@@ -92,9 +92,9 @@ indices:
     
   forms:
     include:
-    - '/en/forms/**'
+    - '/forms/**'
     exclude:
-    - /en/forms
+    - /forms
     target: /query-index-forms.json
     properties:
       title:
