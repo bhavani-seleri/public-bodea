@@ -93,6 +93,8 @@ indices:
   forms:
     include:
     - '/en/forms/**'
+    exclude:
+    - /en/forms
     target: /query-index-forms.json
     properties:
       title:
@@ -101,8 +103,3 @@ indices:
       description:
         select: head > meta[name="description"]
         value: attribute(el, "content")
-      path:
-        select: head > meta[property="og:url"]
-        value: |
-          const url = new URL(attribute(el, "content"));
-          return url.pathname;
